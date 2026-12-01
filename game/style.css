@@ -1,0 +1,38 @@
+/* Sunsprout Valley: warm storybook morning. Cream sky, soft green beds,
+   terracotta path, one sun-yellow accent. Serif title for the storybook
+   voice, system sans for HUD numbers so they stay readable small. */
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #f7ead0;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+main { height: 100%; }
+#game {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  touch-action: none;
+  cursor: pointer;
+}
+#game:focus-visible {
+  outline: 4px solid #b7791f;
+  outline-offset: -4px;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
